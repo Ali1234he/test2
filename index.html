@@ -1,41 +1,45 @@
 <!DOCTYPE html>
 <html lang="en">
-<head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <link rel="stylesheet" href="./style.css">
-  <title>Document</title>
-</head>
-<body>
-  <div class="login-card">
-    <h2>Login</h2>
-    <form id="loginForm">
-      <div class="input-group">
-        <label for="number">Phone</label>
-        <input type="text" id="number" placeholder="09121111111" required />
-      </div>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="./style.css" />
+    <title>Document</title>
+  </head>
+  <body>
+    <div class="login-card">
+      <h2 class="title ">Login</h2>
+      <form id="loginForm">
+        <div class="registerForm ">
+          <div class="input-group">
+            <label for="number">Phone</label>
+            <input type="text" id="number" placeholder="09121111111" required />
+          </div>
 
-      <div class="input-group">
-        <label for="first-name">First name</label>
-        <input type="text" id="first-name"required />
-      </div>
-      <div class="input-group">
-        <label for="last-name">Last name</label>
-        <input type="text" id="last-name"required />
-      </div>
+          <div class="input-group hidden">
+            <label for="first-name">First name</label>
+            <input type="text" id="first-name" required />
+          </div>
 
+          <div class="input-group hidden">
+            <label for="last-name">Last name</label>
+            <input type="text" id="last-name" required />
+          </div>
 
-      <button class="hidden" id="signin" type="submit">Sign In</button>
-      <button id="signup" type="submit">Sign up</button>
-    </form>
+        </div>
+        <div class="welcome">
+            welcome to our website
+        </div>
 
-    <!-- <p class="footer-text">
+        <button class="" id="signin" type="submit">Sign In</button>
+        <button class="hidden" id="signup" type="submit">Sign up</button>
+      </form>
+
+      <!-- <p class="footer-text">
       Don’t have an account? <a href="#">Sign up</a>
     </p> -->
-  </div>
+    </div>
 
-
-
-  <script src="./app.js"></script>
-</body>
+    <script src="./app.js"></script>
+  </body>
 </html>
